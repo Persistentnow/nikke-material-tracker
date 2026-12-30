@@ -37,24 +37,37 @@
 
 ## 🛠️ 技术栈
 
-- **前端框架**: 纯HTML5 + CSS3 + JavaScript
-- **样式框架**: Tailwind CSS v3
-- **图标库**: Font Awesome 4.7.0
-- **图表库**: Chart.js（用于数据可视化）
-- **部署**: GitHub Pages + GitHub Actions
+- **前端架构**: 零构建模块化 HTML5 + CSS3 + 原生 ES6+ JavaScript（双击 `index.html` 与 GitHub Pages 均可直接运行）
+- **视觉体系**: 自研 NIKKE ARK OS 设计令牌（三主题联动 + 内联定制 SVG 图标，无冗余图标库依赖）
+- **图表库**: Chart.js 4 + chartjs-plugin-zoom（主题自适应交互图表）
+- **表格导入导出**: SheetJS (XLSX) + UTF-8 BOM CSV + JSON 备份
+- **部署**: GitHub Pages
 
 ## 📦 项目结构
 
 ```
 nikke-material-tracker/
-├── index.html              # 主页面
-├── script.js               # JavaScript逻辑
-├── style.css               # 样式文件
-├── README.md              # 项目说明
-├── .gitignore             # Git忽略文件
-└── .github/               # GitHub配置
-    └── workflows/         # GitHub Actions工作流
-        └── deploy.yml     # 自动部署配置
+├── index.html              # 主页面（语义化战术指挥终端 + 内联定制 SVG）
+├── css/
+│   ├── tokens.css          # 三套主题设计令牌（暗夜方舟 / 极昼白银 / 朝圣黑金）
+│   ├── base.css            # 重置样式、微网格背景与等宽数字规范
+│   ├── layout.css          # 顶部指挥栏、KPI 遥测带与 12 列 Bento 工作台布局
+│   ├── components.css      # 战术切角面板、步进器、阶段胶囊、图表、表格与弹窗
+│   └── lab.css             # 三视图导航、双版本规则卡、欧非实验室、热力图与战报样式
+├── js/
+│   ├── constants.js        # 国服(1~7阶/3次) & 国际服新版(1~9阶/3~5次)双规则与离散概率表
+│   ├── utils.js            # 时区安全日期工具、表单验证与格式化
+│   ├── calculations.js     # 纯计算引擎、Z-Score 欧非概率鉴定模型与智能月期望
+│   ├── store.js            # 状态管理、规则版本快照持久化与原子批次撤销栈
+│   ├── ui.js               # Toast 通知、自定义确认弹窗、模态框与主题联动
+│   ├── charts.js           # 主题自适应 Chart.js 可视化（趋势/全阶段分布/差值直方图）
+│   ├── luck.js             # ARK 欧非鉴定实验室（百分位仪表、0~3颗分布、战绩墙、52周热力图）
+│   ├── poster.js           # 纯 Canvas 高清 PNG 战术欧非鉴定战报卡生成器
+│   ├── planner.js          # 新妮姬备战攒石倒计时 & 升阶/国际服改版收益模拟器
+│   ├── io.js               # JSON / CSV / Excel 模板与批量导入导出（兼容 3~5 次）
+│   ├── batch.js            # 动态适配 3~5 次与 1~9 阶的全宽批量录入工作台
+│   └── app.js              # 三视图主控制器与快捷键绑定
+└── README.md
 ```
 
 ## 🚀 快速开始
@@ -218,6 +231,18 @@ git push -u origin main
 2. **Discussions**：分享使用经验和建议
 
 ## 📝 更新日志
+
+### V3.0.0 (2026-12-30)
+
+> 🐾 **V3.0.0 由可爱的 Neon 猫猫开发** ✨
+
+- 🎨 **NIKKE ARK OS 战术终端美学重构**：采用方舟战术 HUD 语言（微网格底纹、战术角标、切角按钮、定制内联 SVG 与等宽数字排版），推出 **暗夜方舟（曜石碳黑） / 极昼白银 / 朝圣黑金** 三套旗舰主题，并与图表、PNG 战报卡全联动
+- 🧭 **三视图顶栏导航**：拆分为「工作台 / 欧非实验室 / 历史档案」，高频单日录入配备 `−/+` 步进器、1~9 阶紧凑胶囊与实时结算预览
+- ⚙️ **国服 / 国际服双规则版本引擎**：支持国服现行（1~7 阶 · 3 次）与国际服新版（1~9 阶 · 3~5 次）一键切换，记录自带版本与期望快照，切换不串味
+- 🧪 **ARK 欧非鉴定实验室**：概率论 Z-Score 百分位段位、0~3+ 颗掉落实测对比、名场面战绩墙、52 周全年欧非日历热力图、纯前端 Canvas 高清 PNG 战报卡、攒石倒计时与升阶收益模拟器
+- ⚡ **Full Burst 双倍日程预设**：周末固定双倍、节日活动区间与交互式月历单日微调，自动联动单日录入、批量录入、Excel 模板与月期望计算
+- 📦 **统一导入导出 & 老系统无损迁移**：新增双模 Excel 速填模板与完整 Excel 双表报表导出，支持拖拽上传、Excel/WPS 直接粘贴、老版 V1/V2 全格式识别与预检冲突策略
+- 🧱 **零构建模块化重构与缺陷修复**：拆分为 `css/`（5 文件）与 `js/`（12 模块），100% 兼容 V1/V2 本地存储与备份；详见 [CHANGELOG.md](CHANGELOG.md)
 
 ### V2.0.0 (2026-06-07)
 - ✨ 完整UI现代化改造

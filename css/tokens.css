@@ -1,0 +1,226 @@
+/* ==========================================================================
+   NIKKE Material Tracker — Flagship Design Tokens & Curated Themes
+   1. dark  — 暗夜方舟 (ARK CARBON: Pure Matte Graphite + HUD Signal Orange)
+   2. light — 极昼白银 (ELYSIUM WHITE: Technical Porcelain + Obsidian Ink)
+   3. nikke — 朝圣黑金 (PILGRIM OBSIDIAN: Velvet Black + Champagne Gold + Frost Ice)
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  /* Core Surfaces — Pure Matte Graphite Carbon (Zero muddy navy cast) */
+  --bg-canvas: #08090b;
+  --bg-glow-1: rgba(255, 255, 255, 0.032);
+  --bg-glow-2: rgba(34, 211, 238, 0.045);
+  --bg-grid-line: rgba(255, 255, 255, 0.026);
+  --bg-surface: #101216;
+  --bg-surface-2: #16191f;
+  --bg-surface-3: #1e222a;
+  --bg-elevated: #242933;
+  --bg-glass: rgba(12, 14, 18, 0.86);
+  --panel-top-specular: rgba(255, 255, 255, 0.085);
+
+  /* Typography */
+  --text-primary: #f4f6f9;
+  --text-secondary: #a1aab8;
+  --text-muted: #687282;
+  --text-inverse: #08090b;
+  --on-accent: #ffffff;
+
+  /* Signature NIKKE Accents — HUD Signal Orange & Telemetry Cyan */
+  --accent: #ff5c1a;
+  --accent-bright: #ff783f;
+  --accent-dim: rgba(255, 92, 26, 0.13);
+  --accent-glow: rgba(255, 92, 26, 0.30);
+
+  --cyan: #22d3ee;
+  --cyan-dim: rgba(34, 211, 238, 0.11);
+  --cyan-glow: rgba(34, 211, 238, 0.24);
+
+  --gold: #f5b938;
+  --gold-dim: rgba(245, 185, 56, 0.13);
+
+  /* Semantic Telemetry */
+  --positive: #10e593;
+  --positive-dim: rgba(16, 229, 147, 0.12);
+  --negative: #ff4560;
+  --negative-dim: rgba(255, 69, 96, 0.14);
+  --warning: #f5b938;
+  --info: #38bdf8;
+
+  /* Hairlines & Structural Borders */
+  --border: rgba(255, 255, 255, 0.082);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-accent: rgba(255, 92, 26, 0.45);
+  --corner-bracket: rgba(255, 255, 255, 0.26);
+
+  /* Shadows */
+  --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.38);
+  --shadow-md: 0 12px 34px rgba(0, 0, 0, 0.52);
+  --shadow-lg: 0 24px 64px rgba(0, 0, 0, 0.72);
+
+  /* Chart Palette */
+  --chart-module: #ff6629;
+  --chart-module-fill: rgba(255, 102, 41, 0.14);
+  --chart-ma: #22d3ee;
+  --chart-expect: #f5b938;
+  --chart-total: #10e593;
+  --chart-total-fill: rgba(16, 229, 147, 0.09);
+  --chart-cumdiff: #c084fc;
+  --chart-grid: rgba(255, 255, 255, 0.055);
+  --chart-text: #8c96a6;
+  --chart-tooltip-bg: #12151a;
+  --chart-tooltip-border: rgba(255, 255, 255, 0.16);
+}
+
+/* ==========================================================================
+   Theme 2: ELYSIUM WHITE — NIKKE In-Game Technical Porcelain & Graphite
+   ========================================================================== */
+[data-theme="light"] {
+  color-scheme: light;
+
+  --bg-canvas: #eef0f3;
+  --bg-glow-1: rgba(239, 75, 12, 0.045);
+  --bg-glow-2: rgba(0, 136, 204, 0.045);
+  --bg-grid-line: rgba(15, 20, 28, 0.036);
+  --bg-surface: #ffffff;
+  --bg-surface-2: #f6f7f9;
+  --bg-surface-3: #ebedf1;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --panel-top-specular: rgba(255, 255, 255, 0.9);
+
+  --text-primary: #11141a;
+  --text-secondary: #4a5364;
+  --text-muted: #7b8494;
+  --text-inverse: #ffffff;
+  --on-accent: #ffffff;
+
+  --accent: #ef4b0c;
+  --accent-bright: #ff6328;
+  --accent-dim: rgba(239, 75, 12, 0.09);
+  --accent-glow: rgba(239, 75, 12, 0.22);
+
+  --cyan: #0088cc;
+  --cyan-dim: rgba(0, 136, 204, 0.10);
+  --cyan-glow: rgba(0, 136, 204, 0.20);
+
+  --gold: #c98200;
+  --gold-dim: rgba(201, 130, 0, 0.11);
+
+  --positive: #059669;
+  --positive-dim: rgba(5, 150, 105, 0.11);
+  --negative: #dc2626;
+  --negative-dim: rgba(220, 38, 38, 0.10);
+  --warning: #d97706;
+  --info: #0284c7;
+
+  --border: rgba(17, 20, 26, 0.088);
+  --border-strong: rgba(17, 20, 26, 0.17);
+  --border-accent: rgba(239, 75, 12, 0.40);
+  --corner-bracket: rgba(17, 20, 26, 0.22);
+
+  --shadow-sm: 0 2px 8px rgba(17, 20, 26, 0.045);
+  --shadow-md: 0 10px 28px rgba(17, 20, 26, 0.08);
+  --shadow-lg: 0 22px 54px rgba(17, 20, 26, 0.14);
+
+  --chart-module: #ef4b0c;
+  --chart-module-fill: rgba(239, 75, 12, 0.11);
+  --chart-ma: #0284c7;
+  --chart-expect: #d97706;
+  --chart-total: #059669;
+  --chart-total-fill: rgba(5, 150, 105, 0.08);
+  --chart-cumdiff: #7c3aed;
+  --chart-grid: rgba(17, 20, 26, 0.06);
+  --chart-text: #596375;
+  --chart-tooltip-bg: #11141a;
+  --chart-tooltip-border: rgba(255, 255, 255, 0.12);
+}
+
+/* ==========================================================================
+   Theme 3: PILGRIM OBSIDIAN — 朝圣黑金 (Velvet Black + Champagne Gold + Frost)
+   ========================================================================== */
+[data-theme="nikke"] {
+  color-scheme: dark;
+
+  --bg-canvas: #070708;
+  --bg-glow-1: rgba(224, 176, 82, 0.075);
+  --bg-glow-2: rgba(184, 212, 232, 0.045);
+  --bg-grid-line: rgba(224, 176, 82, 0.034);
+  --bg-surface: #100f11;
+  --bg-surface-2: #171519;
+  --bg-surface-3: #211e24;
+  --bg-elevated: #27232b;
+  --bg-glass: rgba(12, 11, 13, 0.88);
+  --panel-top-specular: rgba(224, 176, 82, 0.16);
+
+  --text-primary: #f6f3ec;
+  --text-secondary: #b5ad9f;
+  --text-muted: #7c756a;
+  --text-inverse: #0a090b;
+  --on-accent: #0b0a0c;
+
+  /* Champagne Tactical Gold & Frost Platinum */
+  --accent: #e0b052;
+  --accent-bright: #f2c974;
+  --accent-dim: rgba(224, 176, 82, 0.13);
+  --accent-glow: rgba(224, 176, 82, 0.28);
+
+  --cyan: #b8d4e8;
+  --cyan-dim: rgba(184, 212, 232, 0.11);
+  --cyan-glow: rgba(184, 212, 232, 0.22);
+
+  --gold: #f0c56b;
+  --gold-dim: rgba(240, 197, 107, 0.14);
+
+  /* Jade Emerald & Velvet Crimson */
+  --positive: #34d399;
+  --positive-dim: rgba(52, 211, 153, 0.12);
+  --negative: #f43f5e;
+  --negative-dim: rgba(244, 63, 94, 0.14);
+  --warning: #f0c56b;
+  --info: #b8d4e8;
+
+  --border: rgba(224, 176, 82, 0.12);
+  --border-strong: rgba(224, 176, 82, 0.24);
+  --border-accent: rgba(224, 176, 82, 0.52);
+  --corner-bracket: rgba(224, 176, 82, 0.46);
+
+  --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.48);
+  --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.64);
+  --shadow-lg: 0 26px 68px rgba(0, 0, 0, 0.82);
+
+  --chart-module: #e0b052;
+  --chart-module-fill: rgba(224, 176, 82, 0.16);
+  --chart-ma: #b8d4e8;
+  --chart-expect: #9d9280;
+  --chart-total: #34d399;
+  --chart-total-fill: rgba(52, 211, 153, 0.09);
+  --chart-cumdiff: #f472b6;
+  --chart-grid: rgba(224, 176, 82, 0.065);
+  --chart-text: #a89f90;
+  --chart-tooltip-bg: #121114;
+  --chart-tooltip-border: rgba(224, 176, 82, 0.34);
+}
+
+/* Shared Design System Tokens */
+:root {
+  --font-display: 'Chakra Petch', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'Noto Sans SC', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Cascadia Code', ui-monospace, SFMono-Regular, monospace;
+
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-snap: cubic-bezier(0.2, 0, 0, 1);
+  --t-fast: 140ms;
+  --t-base: 220ms;
+  --t-slow: 340ms;
+
+  --header-h: 64px;
+  --container-max: 1380px;
+}
