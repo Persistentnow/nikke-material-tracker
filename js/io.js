@@ -519,7 +519,7 @@
       expectations: NMT.store.state.expectations,
       settings: NMT.store.state.settings,
       exportDate: new Date().toISOString(),
-      version: '3.0.0'
+      version: '3.1.0'
     };
     const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
     downloadBlob(blob, `nikke-material-backup-${NMT.utils.getTodayString()}.json`);

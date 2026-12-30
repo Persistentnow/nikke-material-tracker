@@ -1127,21 +1127,42 @@
     </div>
   </div>
 
-  <!-- Modal 3: PNG Tactical Share Poster Preview -->
+  <!-- Modal 3: Multi-Template Character & Tactical Share Poster Preview -->
   <div class="modal-backdrop" id="modal-poster" role="dialog" aria-modal="true" aria-labelledby="modal-poster-title">
-    <div class="modal-dialog" style="max-width:560px;">
+    <div class="modal-dialog" style="max-width:640px;">
       <div class="modal-head">
         <h3 class="modal-title" id="modal-poster-title">
           <svg width="17" height="17" class="text-accent"><use href="#ico-share"></use></svg>
-          NIKKE 战术欧非鉴定战报卡
+          NIKKE 战报卡工坊（多模板导出）
         </h3>
         <button type="button" class="btn btn-ghost btn-icon" data-close-modal="modal-poster" aria-label="关闭">
           <svg width="16" height="16"><use href="#ico-close"></use></svg>
         </button>
       </div>
-      <div class="modal-body" style="align-items:center;">
+      <div class="modal-body" style="gap:12px;">
+        <!-- Template Picker -->
+        <div class="poster-tpl-bar" role="tablist" aria-label="战报模板">
+          <button type="button" class="poster-tpl-btn active" data-poster-tpl="doro" role="tab" aria-selected="true">Doro 欧非梗图</button>
+          <button type="button" class="poster-tpl-btn" data-poster-tpl="scarlet" role="tab" aria-selected="false">红莲 · 绯红斩击</button>
+          <button type="button" class="poster-tpl-btn" data-poster-tpl="crown" role="tab" aria-selected="false">皇冠 · 白金圣殿</button>
+          <button type="button" class="poster-tpl-btn" data-poster-tpl="ark" role="tab" aria-selected="false">方舟经典档案</button>
+        </div>
+
+        <!-- Optional Commander Name & Doro Mood Override -->
+        <div class="poster-options-row">
+          <div class="poster-name-wrap">
+            <label for="poster-commander-name">指挥官署名</label>
+            <input type="text" id="poster-commander-name" class="input" maxlength="20" placeholder="可选，如：指挥官 / 昵称">
+          </div>
+          <div class="segmented" id="doro-mood-controls" role="group" aria-label="Doro 表情形态">
+            <button type="button" class="seg-btn subtle active" data-doro-mood="auto">按实测自动</button>
+            <button type="button" class="seg-btn subtle" data-doro-mood="lucky">欧皇捧石</button>
+            <button type="button" class="seg-btn subtle" data-doro-mood="unlucky">非酋抱橘</button>
+          </div>
+        </div>
+
         <div class="poster-preview-wrap">
-          <canvas id="poster-canvas" width="960" height="1220"></canvas>
+          <canvas id="poster-canvas" width="1080" height="1080"></canvas>
         </div>
       </div>
       <div class="modal-foot">
@@ -1191,6 +1212,7 @@
   <script src="js/ui.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/luck.js"></script>
+  <script src="js/poster-assets.js"></script>
   <script src="js/poster.js"></script>
   <script src="js/planner.js"></script>
   <script src="js/io.js"></script>

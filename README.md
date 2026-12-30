@@ -4,7 +4,7 @@
 
 **专为《胜利女神：新的希望》/《GODDESS OF VICTORY: NIKKE》指挥官打造的异常拦截战（克拉肯）定制模组追踪与欧非分析终端**
 
-[![Version](https://img.shields.io/badge/version-V3.0.0-ff5c1a?style=flat-square)](https://github.com/Persistentnow/nikke-material-tracker/releases)
+[![Version](https://img.shields.io/badge/version-V3.1.0-ff5c1a?style=flat-square)](https://github.com/Persistentnow/nikke-material-tracker/releases)
 [![Zero Build](https://img.shields.io/badge/architecture-Zero--Build%20HTML%2FJS-22d3ee?style=flat-square)](#%EF%B8%8F-技术栈与架构)
 [![Offline First](https://img.shields.io/badge/storage-LocalStorage%20100%25%20Local-10e593?style=flat-square)](#-数据隐私与兼容性)
 [![License](https://img.shields.io/badge/license-MIT-e0b052?style=flat-square)](LICENSE)
@@ -40,7 +40,11 @@
 - **单次掉落实测 vs 理论分布**：在普通日样本上双柱对比 `0 颗（光头）/ 1 颗 / 2 颗（双黄）/ 3+ 颗（1% 极限金光）` 的真实占比与官方理论概率。
 - **名场面战绩墙**：自动追踪「当日全光头惨案」「单次 3+ 颗极限金光」「单日 MVP 爆发」「历史最黑一日」「最长连欧 / 连非纪录」。
 - **52 周全年欧非日历热力图**：类似 GitHub 贡献图的 364 天每日欧非色温矩阵，悬停或点击任意日期格即刻查看详情。
-- **一键生成 PNG 战术战报卡**：纯前端 Canvas 绘制 `960×1220` 三主题自适应高清战报图，支持一键下载 PNG 或直接复制到剪贴板发群晒欧/哭非。
+- **多模板角色战报卡工坊（一键导出 PNG）**：纯前端 Canvas 渲染，支持 4 套风格模板与**指挥官自定义署名**，内联高还原度 Q 版 / SD 立绘（离线 `file://` 与 GitHub Pages 均可无损下载或复制图片）：
+  - **Doro 欧非双形态梗图卡（`1080×1080`）**：自动按实测欧非切换「四足欧皇 Doro 捧石头」与「委屈非酋 Doro 抱橘子」（亦可手动切换预览）
+  - **红莲：暗影 · 绯红斩击卡（`960×1220`）**：黑赤水墨刀光 + 飘落红樱 + SD 立绘与古风判词
+  - **皇冠 · 白金圣殿嘉奖令（`960×1220`）**：象牙白瓷 + 香槟金纹框 + 皇冠 SD 立绘
+  - **方舟经典档案卡（`960×1220`）**：随当前 UI 三主题实时同步配色
 - **攒石倒计时 & 升阶收益模拟器**：设定目标模组数与当前库存，按「当前规则理论效率」与「个人实测效率」双口径预估达成日期，并横向对比升阶及国服→国际服改版的月度增幅。
 
 ### 4. ⚡ Full Burst 双倍日程预设
@@ -127,7 +131,8 @@ nikke-material-tracker/
 │   ├── ui.js               # Toast 通知、自定义确认弹窗、模态框与主题联动
 │   ├── charts.js           # 主题自适应 Chart.js 可视化（趋势 / 阶段分布 / 差值直方图）
 │   ├── luck.js             # ARK 欧非鉴定实验室（百分位仪表、0~3颗分布、战绩墙、52周热力图）
-│   ├── poster.js           # 纯 Canvas 高清 PNG 战术欧非鉴定战报卡生成器
+│   ├── poster-assets.js    # 内联高还原度 Doro / 红莲：暗影 / 皇冠 Q 版立绘（离线零跨域）
+│   ├── poster.js           # 4 套多模板 Canvas 高清 PNG 战报卡工坊生成器
 │   ├── planner.js          # 新妮姬备战攒石倒计时 & 升阶/国际服改版收益模拟器
 │   ├── io.js               # 统一拖拽/粘贴解析器、Excel 双模模板、完整报表导出与老数据迁移
 │   ├── batch.js            # 动态适配 3~5 次与 1~9 阶、联动双倍日程的批量录入工作台
@@ -147,6 +152,13 @@ nikke-material-tracker/
 ---
 
 ## 📝 更新日志
+
+### V3.1.0 (2026-12-30)
+
+> 🐾 **V3.1.0 由可爱的 Neon 猫猫开发** ✨
+
+- 🖼️ **NIKKE 战报卡工坊（4 套多模板 PNG 导出）**：新增 **Doro 欧非双形态梗图卡**（四足欧皇捧石 / 非酋抱橘自动切换与手动预览）、**红莲：暗影 · 绯红斩击卡**、**皇冠 · 白金圣殿嘉奖令**，并保留主题联动的 **方舟经典档案卡**
+- ✍️ **指挥官自定义署名 & 离线零跨域**：支持战报抬头署名本地记忆，4 张高还原度立绘内联打包于 `js/poster-assets.js`（仅 214 KB），双击 `index.html` 与线上访问均支持一键下载 PNG 或复制剪贴板
 
 ### V3.0.0 (2026-12-30)
 

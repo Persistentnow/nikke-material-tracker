@@ -732,7 +732,65 @@ button.hm-cell:focus-visible {
   color: var(--accent);
 }
 
-/* -------------------- Poster Canvas Preview -------------------- */
+/* -------------------- Poster Canvas Preview & Template Switcher -------------------- */
+.poster-tpl-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.poster-tpl-btn {
+  padding: 8px 6px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--bg-surface-2);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: all var(--t-fast);
+  white-space: nowrap;
+}
+
+.poster-tpl-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text-primary);
+}
+
+.poster-tpl-btn.active {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--on-accent);
+  box-shadow: 0 2px 10px var(--accent-glow);
+}
+
+.poster-options-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.poster-name-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  min-width: 190px;
+}
+
+.poster-name-wrap label {
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  white-space: nowrap;
+}
+
+.poster-name-wrap .input {
+  padding: 5px 9px;
+  font-size: 0.8rem;
+}
+
 .poster-preview-wrap {
   width: 100%;
   display: flex;
@@ -745,10 +803,16 @@ button.hm-cell:focus-visible {
 
 #poster-canvas {
   width: 100%;
-  max-width: 440px;
+  max-width: 455px;
   height: auto;
   border-radius: var(--radius-xs);
   box-shadow: var(--shadow-md);
+}
+
+@media (max-width: 640px) {
+  .poster-tpl-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* -------------------- Data I/O Hub (Dropzone, Preview, Paste) -------------------- */
