@@ -1,0 +1,14 @@
+# Local personal spreadsheets & exported data backups
+*.xlsx
+*.xls
+*.csv
+nikke-sync-*.json
+nikke-material-*.json
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+.vscode/
+.idea/
