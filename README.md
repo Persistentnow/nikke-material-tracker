@@ -4,7 +4,7 @@
 
 **专为《胜利女神：新的希望》/《GODDESS OF VICTORY: NIKKE》指挥官打造的异常拦截战（克拉肯）定制模组追踪与欧非分析终端**
 
-[![Version](https://img.shields.io/badge/version-V3.1.0-ff5c1a?style=flat-square)](https://github.com/Persistentnow/nikke-material-tracker/releases)
+[![Version](https://img.shields.io/badge/version-V3.2.0-ff5c1a?style=flat-square)](https://github.com/Persistentnow/nikke-material-tracker/releases)
 [![Zero Build](https://img.shields.io/badge/architecture-Zero--Build%20HTML%2FJS-22d3ee?style=flat-square)](#%EF%B8%8F-技术栈与架构)
 [![Offline First](https://img.shields.io/badge/storage-LocalStorage%20100%25%20Local-10e593?style=flat-square)](#-数据隐私与兼容性)
 [![License](https://img.shields.io/badge/license-MIT-e0b052?style=flat-square)](LICENSE)
@@ -34,6 +34,11 @@
   - **国际服新版（克拉肯强化）**：1–9 阶独立上调（7/8/9 阶分别 45/47/50 零件），支持同步器 400/600 级解锁 **3 / 4 / 5 次/日**。
 - **历史快照完全隔离**：每条记录保存时固化当时的版本规则与期望快照，未来国服同步新版本切换规则时，历史老数据欧非统计绝不串味。
 - **高频录入提效**：单日录入采用 `− / +` 快速步进器、1–9 阶紧凑战术胶囊与「全次快速设阶」快捷栏，紧邻提交键展示实时结算预览；支持全宽「批量录入」模式。
+- **四大战术分析视图（产出趋势与深度分析）**：
+  - **产出趋势**：超过 60 天自动切换「大数据平滑模式」（加粗 7 日均线为主视觉、淡化每日噪点），支持滚轮缩放与拖拽平移。
+  - **欧非心电图**：以 0 轴为界自动切换绿/红双色累计欧非曲线，叠加统计学 `±1σ` 正常波动走廊。
+  - **月度收成**：按月堆叠成品定制模组 + 零件折合模组，并叠加当月理论期望线横向对照。
+  - **玄学透视（三视角）**：一键切换「双倍 vs 普通日掉率检验」「一周手气排行」「第 1–5 次拦截顺位出货」并实时输出结论。
 
 ### 3. 🧪 ARK 欧非鉴定实验室
 - **科学概率论欧非评分**：基于克拉肯各阶段真实的 0 / 1 / 2 / 3 颗离散掉落概率计算累计理论均值 $\mu$、标准差 $\sigma$ 与 $Z\text{-Score}$，给出 **「超越全服 XX.X% 指挥官」** 仪表盘及 NIKKE 专属段位（*SSR 朝圣者体质* → *全爆裂欧皇* → *微欧先锋* → *方舟标准打工人* → *克拉肯的慈善家* → *纯血非酋预警*）。
@@ -129,7 +134,7 @@ nikke-material-tracker/
 │   ├── calculations.js     # 纯计算引擎、Z-Score 欧非概率鉴定模型与双倍日程判定
 │   ├── store.js            # 集中状态管理、规则快照持久化与原子批次撤销栈
 │   ├── ui.js               # Toast 通知、自定义确认弹窗、模态框与主题联动
-│   ├── charts.js           # 主题自适应 Chart.js 可视化（趋势 / 阶段分布 / 差值直方图）
+│   ├── charts.js           # 主题自适应 Chart.js 可视化（产出趋势 / 欧非心电图 / 月度收成 / 玄学透视三视角）
 │   ├── luck.js             # ARK 欧非鉴定实验室（百分位仪表、0~3颗分布、战绩墙、52周热力图）
 │   ├── poster-assets.js    # 内联高还原度 Doro / 红莲：暗影 / 皇冠 Q 版立绘（离线零跨域）
 │   ├── poster.js           # 4 套多模板 Canvas 高清 PNG 战报卡工坊生成器
@@ -152,6 +157,12 @@ nikke-material-tracker/
 ---
 
 ## 📝 更新日志
+
+### V3.2.0 (2027-01-01)
+
+> 🐾 **V3.2.0 由可爱的 Neon 猫猫开发** ✨
+
+- 📊 **重塑「产出趋势与深度分析」四大视图**：升级 **产出趋势**（超 60 天自动开启 7 日均线大数据平滑模式），新增 **欧非心电图**（0 轴绿/红双色累计曲线 + `±1σ` 概率波动走廊）、**月度收成**（成品模组 + 零件折合双层堆叠对照当月理论期望线）与 **玄学透视**（双倍 vs 普通日 / 一周手气 / 拦截顺位出货三视角与实时结论栏）
 
 ### V3.1.0 (2026-12-30)
 

@@ -12,7 +12,8 @@
     settings: { ...NMT.DEFAULT_SETTINGS },
     statsView: 'daily', // 'daily' | 'monthly'
     entryMode: 'single', // 'single' | 'batch'
-    chartTab: 'trend', // 'trend' | 'stage' | 'diff'
+    chartTab: 'trend', // 'trend' | 'luckCurve' | 'monthly' | 'insights'
+    insightLens: 'burst', // 'burst' | 'weekday' | 'slot'
     chartRange: 'all', // 'all' | '30' | '7'
     sortBy: 'date', // 'date' | 'diff'
     filters: {

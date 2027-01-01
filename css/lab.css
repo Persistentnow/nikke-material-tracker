@@ -1152,6 +1152,26 @@ button.hm-cell:focus-visible {
   height: 32px;
 }
 
+/* -------------------- Analytics Insights Sub-Bar -------------------- */
+.insights-subbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-2);
+  border: 1px solid var(--border);
+}
+
+.insights-verdict {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--cyan);
+}
+
 @media (max-width: 640px) {
   .sched-range-form {
     grid-template-columns: minmax(0, 1fr);

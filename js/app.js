@@ -1177,6 +1177,18 @@
       });
     });
 
+    document.querySelectorAll('[data-insight-lens]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        NMT.store.state.insightLens = btn.dataset.insightLens;
+        document.querySelectorAll('[data-insight-lens]').forEach((b) => {
+          const active = b.dataset.insightLens === NMT.store.state.insightLens;
+          b.classList.toggle('active', active);
+          b.setAttribute('aria-selected', String(active));
+        });
+        NMT.charts.render();
+      });
+    });
+
     document.querySelectorAll('[data-chart-range]').forEach((btn) => {
       btn.addEventListener('click', () => {
         NMT.store.state.chartRange = btn.dataset.chartRange;

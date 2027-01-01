@@ -450,16 +450,17 @@
                 <svg width="16" height="16"><use href="#ico-chart"></use></svg>
               </div>
               <div>
-                <h2 class="panel-title">产出趋势与分布</h2>
-                <div class="panel-subtitle">DATA VISUALIZATION</div>
+                <h2 class="panel-title">产出趋势与深度分析</h2>
+                <div class="panel-subtitle">TACTICAL ANALYTICS DECK</div>
               </div>
             </div>
 
             <div class="chart-toolbar">
               <div class="segmented" role="tablist" aria-label="图表类型">
                 <button type="button" class="seg-btn active" data-chart-tab="trend" role="tab" aria-selected="true">产出趋势</button>
-                <button type="button" class="seg-btn" data-chart-tab="stage" role="tab" aria-selected="false">阶段分布</button>
-                <button type="button" class="seg-btn" data-chart-tab="diff" role="tab" aria-selected="false">差值分布</button>
+                <button type="button" class="seg-btn" data-chart-tab="luckCurve" role="tab" aria-selected="false">欧非心电图</button>
+                <button type="button" class="seg-btn" data-chart-tab="monthly" role="tab" aria-selected="false">月度收成</button>
+                <button type="button" class="seg-btn" data-chart-tab="insights" role="tab" aria-selected="false">玄学透视</button>
               </div>
               <div class="segmented" role="group" aria-label="时间范围">
                 <button type="button" class="seg-btn subtle active" data-chart-range="all">全部</button>
@@ -470,6 +471,16 @@
           </div>
 
           <div class="panel-body">
+            <!-- Sub-Lens Switcher (Only visible under 玄学透视) -->
+            <div class="insights-subbar hidden" id="insights-subbar">
+              <div class="segmented" role="tablist" aria-label="玄学透视维度">
+                <button type="button" class="seg-btn subtle active" data-insight-lens="burst" role="tab" aria-selected="true">双倍 vs 普通日</button>
+                <button type="button" class="seg-btn subtle" data-insight-lens="weekday" role="tab" aria-selected="false">一周手气</button>
+                <button type="button" class="seg-btn subtle" data-insight-lens="slot" role="tab" aria-selected="false">拦截顺位出货</button>
+              </div>
+              <span class="insights-verdict mono" id="insights-verdict"></span>
+            </div>
+
             <div class="chart-canvas-stage">
               <canvas id="mainChart"></canvas>
               <div class="chart-empty hidden" id="chart-empty">
